@@ -1,3 +1,5 @@
+
+
 # Parallel CNN Inference on 3 MacBooks
 
 This repo is the macOS-host mirror of the existing `parallel-macbook-cluster-setup`
@@ -141,7 +143,7 @@ parallel algorithm remains C++17/OpenMPI.
 
 
 
-It writes correctness, speedup, communication, load-balance, and topology-aware
+Method 2 writes correctness, speedup, communication, load-balance, and topology-aware
 mapping evidence:
 
 - `summary.csv`
